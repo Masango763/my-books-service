@@ -9,7 +9,7 @@ const doc = {
   schemes: ['https'],
 };
 
-const outputFile = './swagger.json';
+const outputFile = './swagger-output.json';
 const endpointsFiles = ['./server.js'];
 
 swaggerAutogen(outputFile, endpointsFiles, doc);

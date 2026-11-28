@@ -1,4 +1,4 @@
-const swaggerAutogen = require('swagger-autogen')();
+import swaggerAutogen from 'swagger-autogen';
 
 const doc = {
   info: {
@@ -9,7 +9,7 @@ const doc = {
   schemes: ['https'],
 };
 
-const outputFile = './swagger.json';
+const outputFile = './swagger-output.json';
 const endpointsFiles = ['./server.js'];
 
-swaggerAutogen(outputFile, endpointsFiles, doc);
+swaggerAutogen()(outputFile, endpointsFiles, doc);
